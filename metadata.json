@@ -1,0 +1,6 @@
+{
+  "name": "Buku Tamu Digital KPU Pariaman",
+  "description": "Aplikasi Buku Tamu Digital resmi Komisi Pemilihan Umum (KPU) Kota Pariaman dengan tanda tangan digital dan dashboard statistik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

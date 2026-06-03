@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom Fade-in Animation keyframes */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Printed Layout configuration */
+@media print {
+  body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11px !important;
+  }
+  
+  /* Hide standard web blocks */
+  header,
+  footer,
+  #registration-form-card,
+  button,
+  #filter-table-section > div,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  /* Show print elements exclusively */
+  .print\:block {
+    display: block !important;
+  }
+
+  /* Ensure table matches standard black borders during printing */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+  
+  th, td {
+    border: 1px solid #475569 !important;
+    padding: 6px 8px !important;
+    background-color: transparent !important;
+    color: #000000 !important;
+  }
+  
+  tr {
+    page-break-inside: avoid !important;
+  }
+}
